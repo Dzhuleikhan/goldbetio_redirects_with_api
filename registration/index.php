@@ -72,6 +72,9 @@ if (isset($_GET['partner']) && !empty($_GET['partner'])) {
 if (isset($_GET['offer']) && !empty($_GET['offer'])) {
     $params['offer'] = $_GET['offer'];
 }
+if (isset($_GET['promocode']) && !empty($_GET['promocode'])) {
+    $params['promocode'] = $_GET['promocode'];
+}
 
 // Build the query string if there are any parameters
 $queryString = !empty($params) ? '&' . http_build_query($params) : '';
